@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="card">
+        <div class="search">
+            <input type="text" placeholder="enter city name" spellcheck="false" id="input">
+            <!-- Spellcheck is there to turn off the red quiggly lines at the bottom of the user input and here it is useful because some city name are not recognized by the browser dictionnary-->
+            <button id="searchBtn"><img src="images/weather/search.png"></button>
+        </div>
+
+        <div class="error">
+            <p id="errorMsg">Invalid city name</p>
+        </div>
+        <!--This div is here in case the user put an invalid city name by making a typo by exemple-->
+
+        <div class="weather">
+            <img src="images/weather/rain.png" class="weather-icon">
+            <!-- Those informations will not be display on the webpage but needed them for the CSS and well might as well stay since it will not change anything -->
+            <h1 class="temp">22°C</h1>
+            <h2 class="city">New York</h2>
+
+            <div class="details">
+                <div class="col">
+                    <img src="images/weather/humidity.png">
+                    <div>
+                        <p class="humidity">50%</p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <img src="images/weather/wind.png">
+                    <div>
+                        <p class="wind">15 km/h</p>
+                        <p>Wind Speed</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
